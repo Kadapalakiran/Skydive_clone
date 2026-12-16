@@ -2,3 +2,4 @@ google-genai
 pyautogui
 pillow
 python-dotenv
+https://github.com/walidboulanouar/freefall
